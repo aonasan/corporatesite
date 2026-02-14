@@ -1,0 +1,768 @@
+/* 共通 */
+/* .scrElement {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opasity 0.8s ease, transform 0.8s ease;
+}
+
+.scrElement.show {
+  opacity: 1;
+  transform: translateY(0);
+} */
+
+body {
+  font-family: "Prata", "Noto Serif JP", "Meiryo";
+  font-size: 15px;
+  color: #595959;
+}
+
+.innerWrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 0 150px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: .15rem;
+  margin-bottom: 80px;
+}
+
+img {
+  width: 100%;
+}
+
+/* ボタン */
+.Btn {
+  background-color: #aaa;
+  border-radius: 4px;
+  width: 150px;
+  height: 40px;
+  margin: 0 auto;
+  align-items: center;
+  display: flex;
+  justify-content: space-evenly;
+  padding-left: 5px;
+  transition: 0.4s ease;
+}
+
+.Btn:hover {
+  background-color: #558D97;
+  color: #fff;
+}
+
+.Btn a {
+  letter-spacing: .08rem;
+}
+
+.Btn img {
+  width: 25px;
+
+}
+
+.line {
+  width: 100%;
+  text-align: center;
+}
+
+.line img {
+  width: 1px;
+}
+
+
+/* ヘッダー */
+header {
+  background-color: #030303;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  z-index: 100;
+}
+
+header img {
+  width: 100px;
+  margin-left: 10px;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.15rem;
+}
+
+/* ハンバーガーメニュー */
+.ham {
+  width: 35px;
+  height: 35px;
+  position: relative;
+  cursor: pointer;
+  display: none;
+}
+
+.bar {
+  width: 100%;
+  height: 2px;
+  background-color: #558D97;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: 0.3s;
+}
+
+.bar:nth-child(1) {
+  transform: translate(-50%, calc(-50% - 10px));
+}
+
+.bar:nth-child(3) {
+  transform: translate(-50%, calc(-50% + 10px));
+}
+
+
+
+/* メイン */
+main {
+  position: relative;
+}
+
+/* TopSec */
+.topSec {
+  position: relative;
+}
+
+.firstView {
+  width: 100%;
+  height: 92vh;
+  background: url(../images/Top.jpg) no-repeat right center/cover;
+}
+
+.firstView-gradation {
+  background-image: linear-gradient(135deg, #030303 0%, transparent 100%);
+  background-size: cover;
+  background-position: left;
+  position: absolute;
+  width: 100%;
+  height: 92vh;
+  left: 0;
+  top: 0;
+}
+
+.topSec .circleBlock {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.circle {
+  background-color: #fff;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto;
+  margin-bottom: -40px;
+}
+
+.topSec .circle img {
+  width: 20px;
+  margin-top: 20px
+}
+
+.topSec h1 {
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: .17rem;
+  line-height: 1.5;
+  background-image: linear-gradient(25deg, #5BD1AF 0%, #00538F 100%);
+  background-clip: text;
+  color: transparent;
+  position: absolute;
+  left: 30px;
+  bottom: 30%;
+}
+
+/* about us Sec */
+.aboutusSec .CO-CREATION {
+  font-size: 90px;
+  color: rgba(182, 182, 182, 0.2);
+  text-align: center;
+}
+
+.aboutusSec .sub-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: -50px;
+  line-height: 1.5;
+}
+
+.aboutusSec .sub-title-2 {
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+
+
+/* Service Sec */
+.serviceSec {
+  display: flex;
+  justify-content: space-between;
+}
+
+.service {
+  flex-basis: 300px;
+  /* 画像ブロックを起点に縦ラインを配置 */
+  position: relative;
+}
+
+.service .number {
+  text-align: center;
+  color: #558D97;
+  margin-bottom: 5px;
+}
+
+.service .servicePhoto img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* 縦ライン */
+.service .service-Line {
+  position: absolute;
+  width: 100%;
+  left: 10%;
+}
+
+.service .service-Line img {
+  width: 2px;
+  height: 80px;
+  margin-top: -30px;
+}
+
+.service .block {
+  display: flex;
+  width: 100%;
+  margin: 60px 0 5px;
+}
+
+.service .block-left {
+  background-color: #558D97;
+  width: 10px;
+  height: 20px;
+  bottom: 0;
+}
+
+.service h3 {
+  font-weight: bold;
+  letter-spacing: 0.1rem;
+  margin-left: 10px;
+}
+
+.service .text {
+  /* font-family: "Noto Sans JP"; */
+  background-color: #E7E6E6;
+  height: 260px;
+  padding: 20px 20px;
+  line-height: 1.5;
+}
+
+.service .text .serviceTitle {
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  margin-bottom: 10px;
+}
+
+
+/* Project Sec */
+.innerWrap-2 {
+  background-color: #558D97;
+  width: 100%;
+  height: 390px;
+  position: absolute;
+  /* mainを起点 */
+  left: 0;
+  bottom: 18%;
+  z-index: -1;
+
+}
+
+.projectSec {
+  margin-bottom: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.projectSec .projectBlock {
+  background-color: #E7E6E6;
+  width: 470px;
+  margin-bottom: 50px;
+  position: relative;
+  filter: grayscale(100%);
+  transition: 0.4s ease;
+  box-shadow: 8px 8px 10px rgb(0, 0, 0, 0.3);
+}
+
+/* グレースケールからホバー時に元の色へ */
+.projectBlock:hover {
+  filter: none;
+  box-shadow: none;
+}
+
+.projectSec .projectBlock img {
+  width: 235px;
+  height: 235px;
+  object-fit: cover;
+}
+
+.blockBox {
+  background-color: #fff;
+  position: absolute;
+  width: 250px;
+  height: 80px;
+  left: 180px;
+  bottom: 50%;
+}
+
+.projectBlock .solid {
+  border: #595959 solid 1px;
+  position: absolute;
+  width: 250px;
+  height: 80px;
+  left: 190px;
+  bottom: 47%;
+  line-height: 1.2rem;
+  padding: 8px 8px 0 5px;
+  font-size: 14px;
+}
+
+
+
+/* otherSec */
+.otherSec .otherBlock {
+  display: flex;
+}
+
+.otherBlock .companyPhoto,
+.contactPhoto {
+  width: 50%;
+  overflow: hidden;
+}
+
+.otherBlock img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: left center;
+  filter: grayscale(1) brightness(0.5);
+  transition: 0.3s ease;
+}
+
+.companyPhoto {
+  position: relative;
+}
+
+.companyTitle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: .15rem;
+}
+
+.contactPhoto {
+  position: relative;
+}
+
+.contactTitle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: .15rem;
+}
+
+/* ホバー時にグレーから元の色 */
+.companyPhoto:hover img {
+  filter: none;
+  transform: scale(1.1);
+}
+
+.contactPhoto:hover img {
+  filter: none;
+  transform: scale(1.1);
+}
+
+
+/* フッター */
+footer {
+  background-color: #030303;
+  width: 100%;
+  height: 50px;
+
+}
+
+footer p {
+  width: 300px;
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 12px;
+  font-size: 12px;
+  color: #fff;
+  letter-spacing: 0.2rem;
+}
+
+
+/* リンク先ページ（共通） */
+.topSec {
+  position: relative;
+}
+
+.topSec .topPhoto img {
+  width: 100%;
+  height: 50vh;
+  object-fit: cover;
+  object-position: right center;
+  filter: brightness(50%);
+}
+
+.topSec h2 {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  top: 50%;
+  color: #fff;
+  line-height: 2.5rem;
+}
+
+
+/* Company */
+.companyDate table {
+  width: 800px;
+  margin: 0 auto;
+}
+
+.companyDate th,
+td {
+  padding: 0 0 80px 0;
+}
+
+th {
+  border-right: solid 2px #aaa;
+  border-radius: 10px;
+  width: 50%;
+  text-align: center;
+}
+
+td {
+  font-weight: 400;
+  padding-left: 80px;
+  line-height: 1.5;
+}
+
+
+/* CONTACT */
+.contactDate {
+  background-color: #eee;
+  height: 900px;
+}
+
+.borderGroup {
+  position: relative;
+  padding-top: 50px;
+}
+
+.border {
+  width: 100%;
+  height: 20px;
+  background-color: #558D97;
+}
+
+.info {
+  background-color: #eee;
+  position: absolute;
+  width: 80px;
+  height: 35px;
+  left: 50px;
+  bottom: -10px;
+  font-size: 20px;
+  letter-spacing: 0.2rem;
+  text-align: center;
+}
+
+/* form */
+form {
+  width: 500px;
+  margin: 0 auto;
+}
+
+form p {
+  margin-top: 50px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  border: solid 1px #595959;
+  width: 500px;
+  height: 50px;
+  padding: 5px 5px;
+  vertical-align: bottom;
+  letter-spacing: 0.1rem;
+}
+
+textarea {
+  height: 100px;
+}
+
+.sendBlock {
+  margin-top: 50px;
+}
+
+
+/* Project記事 */
+article {
+  width: 800px;
+  margin: 0 auto;
+  line-height: 1.8;
+  letter-spacing: 0.1rem;
+}
+
+.projectText {
+  margin: 100px 0 150px 0;
+}
+
+
+
+
+/* max800px SP */
+@media (max-width: 800px) {
+
+  /* 全体共通 */
+  .innerWrap {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  /* ハンバーガーメニュー */
+  .ham {
+    display: block;
+  }
+
+  .ham.active .bar:nth-child(1) {
+    transform: translate(-50%, -50%) rotate(45deg);
+    transition: 0.2s;
+  }
+
+  .ham.active .bar:nth-child(3) {
+    transform: translate(-50%, -50%) rotate(-45deg);
+    transition: 0.2s;
+  }
+
+  .ham.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  nav {
+    background-color: rgba(179, 177, 177, 0.6);
+    position: fixed;
+    top: -50vh;
+    left: 0;
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+  }
+
+  nav.active {
+    top: 0;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+
+
+  /* ボタン */
+  .Btn {
+    background-color: #558D97;
+    color: #fff;
+    font-size: 13px;
+  }
+
+  .line img {
+    width: 0.5px;
+  }
+
+
+  /* first view */
+  .topSec h1 {
+    font-size: 28px;
+  }
+
+  /* About Us Sec */
+  .aboutusSec .CO-CREATION {
+    font-size: 50px;
+  }
+
+  .aboutusSec .sub-title {
+    font-size: 16px;
+    margin-top: -30px;
+  }
+
+  .aboutusSec .sub-title-2 {
+    font-size: 14px;
+  }
+
+  /* ServiceSec */
+  .serviceSec {
+    display: block;
+    width: 300px;
+    margin-bottom: 30px;
+    margin: 0 auto;
+  }
+
+  .service {
+    margin-bottom: 50px;
+  }
+
+  /* 縦ライン */
+  .service .service-Line {
+    position: absolute;
+    width: 10px;
+    left: 20px;
+  }
+
+  .service .service-Line img {
+    height: 55px;
+  }
+
+  .service .block {
+    margin: 30px 0 5px;
+  }
+
+  /* Project Sec */
+  .innerWrap-2 {
+    width: 100%;
+    height: 1200px;
+    bottom: 8%;
+  }
+
+  .projectSec {
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .projectSec .projectBlock {
+    margin: 0 auto;
+    width: 300px;
+    margin-bottom: 50px;
+    filter: none;
+    box-shadow: 5px 5px 10px rgb(0, 0, 0, 0.3);
+  }
+
+  .blockBox {
+    width: 300px;
+    left: 0;
+    bottom: 0;
+  }
+
+  .projectBlock .solid {
+    width: 300px;
+    height: 80px;
+    border-color: #fff;
+    left: 0px;
+    bottom: 0px;
+  }
+
+  /* Project記事ページ */
+  article {
+    width: 300px;
+    font-size: 13px;
+  }
+
+  .projectText {
+    margin: 0px 0 50px 0;
+  }
+
+  /* other */
+  .otherSec .otherH2 {
+    bottom: 40%;
+  }
+
+  .otherH2 a {
+    font-size: 16px;
+  }
+
+
+  /* Company */
+  .companyDate table {
+    width: 300px;
+  }
+
+  .companyDate th,
+  td {
+    padding: 0 0 20px 0;
+  }
+
+  th {
+    border-right: solid 1px #aaa;
+    border-radius: 10px;
+    width: 30%;
+    text-align: left;
+  }
+
+  td {
+    /* font-weight: 400; */
+    padding-left: 20px;
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  /* CONTACT */
+  /* form */
+  form {
+    width: 300px;
+    margin: 0 auto;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    border: solid 1px #595959;
+    width: 300px;
+    height: 25px;
+    padding: 5px 5px;
+    vertical-align: bottom;
+    letter-spacing: 0.1rem;
+  }
+
+  textarea {
+    height: 80px;
+  }
+
+
+}
